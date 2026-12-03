@@ -1,0 +1,52 @@
+{
+  "mesh_width": 0.25,
+  "dimension": 2708,
+  "left_row_l1": [
+    1.7957189941708318,
+    1.2605760645625728
+  ],
+  "free_row_l1": [
+    0.29452208551063774,
+    1074212.0690401176
+  ],
+  "left_correction": [
+    -2.830799549473731e-38,
+    -9.225723310882763e-31
+  ],
+  "label_margins": [
+    9.999997169200452e-32,
+    9.077427668911723e-30
+  ],
+  "max_admissible_isotropic_left_radius": 8.450312494648313e-36,
+  "right_margin": 6.868140685015518e-16,
+  "gain_max": 1.3214347482342683,
+  "gain_left": [
+    0.34136038125954404,
+    1.3214347482342683,
+    0.6368055905724794,
+    0.8442679147059278
+  ],
+  "gain_right": [
+    6.084606411170398e-130,
+    1.8033863159018586e-130,
+    5.702226611231586e-128,
+    5.702226611231586e-128
+  ],
+  "left_label_gain": [
+    0.0030386669497215277,
+    2.419641071078571e-09
+  ],
+  "worst_normalized_gain": 3.127540547337508e+35,
+  "normalized_peak_x": -168.0,
+  "radius_left": 4.225156247324157e-36,
+  "radius_right": 3.434070342507759e-16,
+  "old_left_residual_cap": 1.3644763658370895e-32,
+  "new_left_residual_cap": 1.1543133668153542e-38,
+  "left_Y_old": 4267.455160039224,
+  "left_Y_new": 0.0036101618590486943,
+  "left_Z_new": 2.4017291594098965e-09,
+  "left_Z_from_frame_9s": 0.0028390023100044806,
+  "left_Z_from_frame_coarse_projection": 0.005285738992937074,
+  "weight_rule": "virtual nodal isotropic audit weights = max(rleft/2,min(1e-10, 1e-6*max_abs(trial node))), except first and last nodes rleft/2 and rright/2",
+  "status": "floating diagnostic at trial Jacobian, only left two rows. LeftBoundaryQuadratic proves the scalar center formula for exact left eigendata. Specific row identification, preconditioner and floating constants still require rigorous bounds. left_Z_new uses a proposed stronger chord bound; the other two Z estimates use the existing 9s tangent bound."
+}

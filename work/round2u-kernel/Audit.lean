@@ -1,0 +1,439 @@
+import Round2uFrozenCoeff
+import Round2uRowKernel
+import Round2uInteger
+import Round2uRowBridge
+import Round2uSlice00
+import Round2uSlice01
+import Round2uSlice02
+import Round2uSlice03
+import Round2uSlice04
+import Round2uSlice05
+import Round2uSlice06
+import Round2uSlice07
+import Round2uSlice08
+import Round2uSlice09
+import Round2uSlice10
+import Round2uSum2706
+import Round2uWorstRow
+import Round2uFrozenBasis
+import Round2uBoundary
+import Round2uFrozenJumps
+import Round2uFrozenSparse
+import Round2uFrozenBridge
+import Round2uActualRow
+import Round2uRowBatch
+import Round2uBatch0000Data
+import Round2uBatch0000P0
+import Round2uBatch0000P1
+import Round2uBatch0000P2
+import Round2uBatch0000P3
+import Round2uBatch0000
+import Round2uBatch0001Data
+import Round2uBatch0001P0
+import Round2uBatch0001P1
+import Round2uBatch0001P2
+import Round2uBatch0001P3
+import Round2uBatch0001
+import Round2uWorstColumn
+import Round2uPhysical
+import Round2uAssembly
+import Round2uRowsChecked
+import Round2uPackedBounds
+import Round2uEntryCaps
+import Round2uPilot
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sumFrom_fin
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sumFrom_add
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.raw_row_identity
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.word_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.block_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.left_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.entry_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.weight_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.denominator_pos
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.coeff_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.IntCheck.row_of_ticks
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.ab_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice000
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice001
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice002
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice003
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice004
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice005
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice006
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice007
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice008
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice009
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice010
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice011
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice012
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice013
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice014
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice015
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice016
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice017
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice018
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice019
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice020
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice021
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice022
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice023
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice024
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice025
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice026
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice027
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice028
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice029
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice030
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice031
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice032
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice033
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice034
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice035
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice036
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice037
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice038
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice039
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice040
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice041
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice042
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice043
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice044
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice045
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice046
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice047
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice048
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice049
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice050
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice051
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice052
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice053
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice054
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice055
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice056
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice057
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice058
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice059
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice060
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice061
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice062
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice063
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice064
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice065
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice066
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice067
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice068
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice069
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice070
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice071
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice072
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice073
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice074
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice075
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice076
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice077
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice078
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice079
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice080
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice081
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice082
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice083
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice084
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice085
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice086
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice087
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice088
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice089
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice090
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice091
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice092
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice093
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice094
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice095
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice096
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice097
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice098
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice099
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice100
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice101
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice102
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice103
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice104
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice105
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice106
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice107
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice108
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice109
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice110
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice111
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice112
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice113
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice114
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice115
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice116
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice117
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice118
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice119
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice120
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice121
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice122
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice123
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice124
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice125
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice126
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice127
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice129
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice130
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice131
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice132
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice133
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice134
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice135
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice136
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice137
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice138
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice139
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice140
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice141
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice142
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice143
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice144
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice145
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice146
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice147
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice148
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice149
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice150
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice151
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice152
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice153
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice154
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice155
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice156
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice157
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice158
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice159
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice160
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice161
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice162
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice163
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice164
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice165
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice166
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice167
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice168
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.slice169
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum32_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum64_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum96_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum128_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum160_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum192_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum224_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum256_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum288_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum320_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum352_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum384_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum416_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum448_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum480_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum512_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum544_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum576_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum608_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum640_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum672_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum704_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum736_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum768_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum800_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum832_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum864_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum896_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum928_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum960_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum992_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1056_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1088_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1120_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1152_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1184_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1216_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1248_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1280_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1312_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1344_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1376_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1408_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1440_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1472_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1504_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1536_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1568_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1600_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1632_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1664_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1696_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1728_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1760_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1792_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1824_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1856_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1888_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1920_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1952_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1984_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2016_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2080_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2112_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2144_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2176_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2208_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2240_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2272_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2304_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2336_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2368_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2400_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2432_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2464_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2496_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2528_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2560_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2592_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2624_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2656_32
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2688_20
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum64_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum128_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum192_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum256_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum320_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum384_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum448_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum512_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum576_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum640_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum704_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum768_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum832_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum896_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum960_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1088_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1152_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1216_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1280_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1344_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1408_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1472_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1536_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1600_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1664_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1728_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1792_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1856_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1920_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1984_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2112_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2176_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2240_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2304_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2368_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2432_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2496_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2560_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2624_64
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum128_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum256_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum384_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum512_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum640_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum768_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum896_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1152_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1280_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1408_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1536_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1664_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1792_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1920_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2176_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2304_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2432_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2560_128
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum256_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum512_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum768_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1280_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1536_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1792_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2304_256
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2560_148
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_512
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum512_512
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_512
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1536_512
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_512
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_1024
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum1024_1024
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2048_660
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_2048
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum0_2708
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2706_exact
+#print axioms HopfSpec.MixedReport.FrozenRows.RowKernel.sum2706_bounds
+#print axioms HopfSpec.MixedReport.FrozenRows.nodeRow_eq_iff
+#print axioms HopfSpec.MixedReport.FrozenRows.displacement_single
+#print axioms HopfSpec.MixedReport.FrozenRows.left_words_eq
+#print axioms HopfSpec.MixedReport.FrozenRows.left_single
+#print axioms HopfSpec.MixedReport.FrozenRows.boundary_single
+#print axioms HopfSpec.MixedReport.FrozenRows.full_jumps
+#print axioms HopfSpec.MixedReport.FrozenRows.jumps_single
+#print axioms HopfSpec.MixedReport.FrozenRows.fullTrialDefect_single
+#print axioms HopfSpec.MixedReport.FrozenRows.frozen_row_norm_of_rat
+#print axioms HopfSpec.MixedReport.FrozenRows.physical_row2706
+#print axioms HopfSpec.MixedReport.FrozenRows.alpha_floor
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.join
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.close_row
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Bits
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Scale
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Part0
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Part1
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Part2
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000Part3
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0000
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Bits
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Scale
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Part0
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Part1
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Part2
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001Part3
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.r0001
+#print axioms HopfSpec.MixedReport.FrozenRows.stress_column
+#print axioms HopfSpec.MixedReport.FrozenRows.required_precision
+#print axioms HopfSpec.MixedReport.frozen_coordinate_lower
+#print axioms HopfSpec.MixedReport.frozen_alpha_lower
+#print axioms HopfSpec.MixedReport.orbit_from_rational_rows
+#print axioms HopfSpec.MixedReport.orbit_from_integer_rows
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.rows_of_groups
+#print axioms HopfSpec.MixedReport.FrozenRows.RowBatch.orbit_given_rows
+#print axioms HopfSpec.MixedReport.FrozenRows.orbit_from_remaining_rows
+#print axioms HopfSpec.PackedBounds.unpack
+#print axioms HopfSpec.PackedBounds.pack_add
+#print axioms HopfSpec.PackedBounds.le_of_packed_slack
+#print axioms HopfSpec.PackedBounds.abs_sum_le_of_packed
+#print axioms HopfSpec.MixedReport.FrozenRows.sum_cap
+#print axioms HopfSpec.MixedReport.FrozenRows.interface_caps

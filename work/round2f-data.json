@@ -1,0 +1,76 @@
+{
+  "node_indices": [
+    352,
+    676
+  ],
+  "arc_indices": [
+    352,
+    675
+  ],
+  "shape": [
+    [
+      325,
+      4
+    ],
+    [
+      324,
+      4,
+      4
+    ]
+  ],
+  "endian": "little",
+  "sha256": {
+    "round2f-centers.f64le": "603a6e7bace502c2ca03f4a6b3ff6a9343212f3a53c3f9faa38065a0e38bb47a",
+    "round2f-blocks.f64le": "6349b4ac5a5ee1740e0fd931f447f900956d1c876f5b6e6c70dac4f6f519fdff"
+  },
+  "first_direction_failure": 207,
+  "batches": [
+    {
+      "count": 32,
+      "radius": "13/2500000000000"
+    },
+    {
+      "count": 48,
+      "radius": "29/1000000000000"
+    },
+    {
+      "count": 102,
+      "radius": "1/100000000"
+    },
+    {
+      "count": 124,
+      "radius": "1/10000000"
+    },
+    {
+      "count": 146,
+      "radius": "1/1000000"
+    },
+    {
+      "count": 155,
+      "radius": "1/380000"
+    },
+    {
+      "count": 182,
+      "radius": "1/20000"
+    }
+  ],
+  "block_growth_bounds": {
+    "base": "8/1000000000000",
+    "prefix_207": "4263615586548164448753823744/94180491131268463134765625",
+    "full_324": "14668982225468498215476081687/238752387178124969482421875"
+  },
+  "trial_sha256": "945d9f25e0b9d55e3d252beafc35f9a222d583bc1bcbf8e9af6fe82add5cfe6b",
+  "radii_sha256": "2f52d6b73e3021d7452b3889ca4ab8604f432d9bb21908809046f7303d1bafbf",
+  "old_centers": {
+    "lean_source_sha256": "6c1fa717c8df41f33724e5ddd7279263dc21492493e3ecd906669f8c6999031e",
+    "count": 353,
+    "components": 1412,
+    "arithmetic": "exact integer cross products",
+    "coordinates": "LeftArcNodes.corrected versus trial[0:353,:]"
+  },
+  "source_jacobian": {
+    "J_data": "cee29b1d01e8be7381e01f09620cd82ecb9a90b5e66a1add0115bb15d260502c",
+    "J_indices": "62393de584243502380cf0b4affb99fcbb10586d8a88d8ed1ceb26c68592ed72",
+    "J_indptr": "32b8ef251299123b1872b0a2dc1b74605d5f028cf755ab420162b539bcdeccd8"
+  }
+}

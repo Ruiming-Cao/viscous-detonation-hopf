@@ -1,0 +1,195 @@
+import Round2vArcGain
+import Round2qDataRows28
+import Round2qDataRows29
+import Round2qDataRows30
+import Round2qDataRows31
+import Round2qDataRows32
+import Round2qDataRows33
+import Round2qDataRows34
+namespace HopfSpec.MixedReport.LastRow
+open FrozenMatching LeftArc.WeightedBatch FourGain
+set_option maxHeartbeats 0
+set_option maxRecDepth 10000
+open private g28_suffix g28_raw0 g28_raw1 g28_raw2 g28_raw3 from Round2qDataRows28
+private theorem arc_pass28_0 : ∀ t : Fin 16, shortArcGood g28_suffix[0+t.val]! (rowWeight (leftGroupRow 28 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v28_0 (t : Fin 16) : arcGood (leftGroupRow 28 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g28_raw0 t) (arc_pass28_0 t)
+private theorem arc_pass28_1 : ∀ t : Fin 16, shortArcGood g28_suffix[16+t.val]! (rowWeight (leftGroupRow 28 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v28_1 (t : Fin 16) : arcGood (leftGroupRow 28 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g28_raw1 t) (arc_pass28_1 t)
+private theorem arc_pass28_2 : ∀ t : Fin 16, shortArcGood g28_suffix[32+t.val]! (rowWeight (leftGroupRow 28 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v28_2 (t : Fin 16) : arcGood (leftGroupRow 28 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g28_raw2 t) (arc_pass28_2 t)
+private theorem arc_pass28_3 : ∀ t : Fin 16, shortArcGood g28_suffix[48+t.val]! (rowWeight (leftGroupRow 28 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v28_3 (t : Fin 16) : arcGood (leftGroupRow 28 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g28_raw3 t) (arc_pass28_3 t)
+theorem arcGainBatch28 (t : Fin 64) : arcGood (leftGroupRow 28 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v28_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v28_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v28_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v28_3 u
+open private g29_suffix g29_raw0 g29_raw1 g29_raw2 g29_raw3 from Round2qDataRows29
+private theorem arc_pass29_0 : ∀ t : Fin 16, shortArcGood g29_suffix[0+t.val]! (rowWeight (leftGroupRow 29 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v29_0 (t : Fin 16) : arcGood (leftGroupRow 29 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g29_raw0 t) (arc_pass29_0 t)
+private theorem arc_pass29_1 : ∀ t : Fin 16, shortArcGood g29_suffix[16+t.val]! (rowWeight (leftGroupRow 29 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v29_1 (t : Fin 16) : arcGood (leftGroupRow 29 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g29_raw1 t) (arc_pass29_1 t)
+private theorem arc_pass29_2 : ∀ t : Fin 16, shortArcGood g29_suffix[32+t.val]! (rowWeight (leftGroupRow 29 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v29_2 (t : Fin 16) : arcGood (leftGroupRow 29 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g29_raw2 t) (arc_pass29_2 t)
+private theorem arc_pass29_3 : ∀ t : Fin 16, shortArcGood g29_suffix[48+t.val]! (rowWeight (leftGroupRow 29 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v29_3 (t : Fin 16) : arcGood (leftGroupRow 29 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g29_raw3 t) (arc_pass29_3 t)
+theorem arcGainBatch29 (t : Fin 64) : arcGood (leftGroupRow 29 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v29_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v29_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v29_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v29_3 u
+open private g30_suffix g30_raw0 g30_raw1 g30_raw2 g30_raw3 from Round2qDataRows30
+private theorem arc_pass30_0 : ∀ t : Fin 16, shortArcGood g30_suffix[0+t.val]! (rowWeight (leftGroupRow 30 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v30_0 (t : Fin 16) : arcGood (leftGroupRow 30 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g30_raw0 t) (arc_pass30_0 t)
+private theorem arc_pass30_1 : ∀ t : Fin 16, shortArcGood g30_suffix[16+t.val]! (rowWeight (leftGroupRow 30 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v30_1 (t : Fin 16) : arcGood (leftGroupRow 30 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g30_raw1 t) (arc_pass30_1 t)
+private theorem arc_pass30_2 : ∀ t : Fin 16, shortArcGood g30_suffix[32+t.val]! (rowWeight (leftGroupRow 30 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v30_2 (t : Fin 16) : arcGood (leftGroupRow 30 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g30_raw2 t) (arc_pass30_2 t)
+private theorem arc_pass30_3 : ∀ t : Fin 16, shortArcGood g30_suffix[48+t.val]! (rowWeight (leftGroupRow 30 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v30_3 (t : Fin 16) : arcGood (leftGroupRow 30 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g30_raw3 t) (arc_pass30_3 t)
+theorem arcGainBatch30 (t : Fin 64) : arcGood (leftGroupRow 30 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v30_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v30_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v30_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v30_3 u
+open private g31_suffix g31_raw0 g31_raw1 g31_raw2 g31_raw3 from Round2qDataRows31
+private theorem arc_pass31_0 : ∀ t : Fin 16, shortArcGood g31_suffix[0+t.val]! (rowWeight (leftGroupRow 31 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v31_0 (t : Fin 16) : arcGood (leftGroupRow 31 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g31_raw0 t) (arc_pass31_0 t)
+private theorem arc_pass31_1 : ∀ t : Fin 16, shortArcGood g31_suffix[16+t.val]! (rowWeight (leftGroupRow 31 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v31_1 (t : Fin 16) : arcGood (leftGroupRow 31 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g31_raw1 t) (arc_pass31_1 t)
+private theorem arc_pass31_2 : ∀ t : Fin 16, shortArcGood g31_suffix[32+t.val]! (rowWeight (leftGroupRow 31 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v31_2 (t : Fin 16) : arcGood (leftGroupRow 31 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g31_raw2 t) (arc_pass31_2 t)
+private theorem arc_pass31_3 : ∀ t : Fin 16, shortArcGood g31_suffix[48+t.val]! (rowWeight (leftGroupRow 31 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v31_3 (t : Fin 16) : arcGood (leftGroupRow 31 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g31_raw3 t) (arc_pass31_3 t)
+theorem arcGainBatch31 (t : Fin 64) : arcGood (leftGroupRow 31 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v31_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v31_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v31_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v31_3 u
+open private g32_suffix g32_raw0 g32_raw1 g32_raw2 g32_raw3 from Round2qDataRows32
+private theorem arc_pass32_0 : ∀ t : Fin 16, shortArcGood g32_suffix[0+t.val]! (rowWeight (leftGroupRow 32 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v32_0 (t : Fin 16) : arcGood (leftGroupRow 32 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g32_raw0 t) (arc_pass32_0 t)
+private theorem arc_pass32_1 : ∀ t : Fin 16, shortArcGood g32_suffix[16+t.val]! (rowWeight (leftGroupRow 32 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v32_1 (t : Fin 16) : arcGood (leftGroupRow 32 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g32_raw1 t) (arc_pass32_1 t)
+private theorem arc_pass32_2 : ∀ t : Fin 16, shortArcGood g32_suffix[32+t.val]! (rowWeight (leftGroupRow 32 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v32_2 (t : Fin 16) : arcGood (leftGroupRow 32 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g32_raw2 t) (arc_pass32_2 t)
+private theorem arc_pass32_3 : ∀ t : Fin 16, shortArcGood g32_suffix[48+t.val]! (rowWeight (leftGroupRow 32 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v32_3 (t : Fin 16) : arcGood (leftGroupRow 32 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g32_raw3 t) (arc_pass32_3 t)
+theorem arcGainBatch32 (t : Fin 64) : arcGood (leftGroupRow 32 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v32_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v32_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v32_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v32_3 u
+open private g33_suffix g33_raw0 g33_raw1 g33_raw2 g33_raw3 from Round2qDataRows33
+private theorem arc_pass33_0 : ∀ t : Fin 16, shortArcGood g33_suffix[0+t.val]! (rowWeight (leftGroupRow 33 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v33_0 (t : Fin 16) : arcGood (leftGroupRow 33 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g33_raw0 t) (arc_pass33_0 t)
+private theorem arc_pass33_1 : ∀ t : Fin 16, shortArcGood g33_suffix[16+t.val]! (rowWeight (leftGroupRow 33 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v33_1 (t : Fin 16) : arcGood (leftGroupRow 33 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g33_raw1 t) (arc_pass33_1 t)
+private theorem arc_pass33_2 : ∀ t : Fin 16, shortArcGood g33_suffix[32+t.val]! (rowWeight (leftGroupRow 33 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v33_2 (t : Fin 16) : arcGood (leftGroupRow 33 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g33_raw2 t) (arc_pass33_2 t)
+private theorem arc_pass33_3 : ∀ t : Fin 16, shortArcGood g33_suffix[48+t.val]! (rowWeight (leftGroupRow 33 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v33_3 (t : Fin 16) : arcGood (leftGroupRow 33 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g33_raw3 t) (arc_pass33_3 t)
+theorem arcGainBatch33 (t : Fin 64) : arcGood (leftGroupRow 33 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v33_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v33_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v33_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v33_3 u
+open private g34_suffix g34_raw0 g34_raw1 g34_raw2 g34_raw3 from Round2qDataRows34
+private theorem arc_pass34_0 : ∀ t : Fin 16, shortArcGood g34_suffix[0+t.val]! (rowWeight (leftGroupRow 34 ⟨0+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v34_0 (t : Fin 16) : arcGood (leftGroupRow 34 ⟨0+t.val,by omega⟩) :=
+  arc_sound _ _ (g34_raw0 t) (arc_pass34_0 t)
+private theorem arc_pass34_1 : ∀ t : Fin 16, shortArcGood g34_suffix[16+t.val]! (rowWeight (leftGroupRow 34 ⟨16+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v34_1 (t : Fin 16) : arcGood (leftGroupRow 34 ⟨16+t.val,by omega⟩) :=
+  arc_sound _ _ (g34_raw1 t) (arc_pass34_1 t)
+private theorem arc_pass34_2 : ∀ t : Fin 16, shortArcGood g34_suffix[32+t.val]! (rowWeight (leftGroupRow 34 ⟨32+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v34_2 (t : Fin 16) : arcGood (leftGroupRow 34 ⟨32+t.val,by omega⟩) :=
+  arc_sound _ _ (g34_raw2 t) (arc_pass34_2 t)
+private theorem arc_pass34_3 : ∀ t : Fin 16, shortArcGood g34_suffix[48+t.val]! (rowWeight (leftGroupRow 34 ⟨48+t.val,by omega⟩)) := by decide +kernel
+private theorem arc_v34_3 (t : Fin 16) : arcGood (leftGroupRow 34 ⟨48+t.val,by omega⟩) :=
+  arc_sound _ _ (g34_raw3 t) (arc_pass34_3 t)
+theorem arcGainBatch34 (t : Fin 64) : arcGood (leftGroupRow 34 t) := by
+  let u : Fin 16 := ⟨t.val%16,Nat.mod_lt _ (by decide)⟩
+  by_cases h0 : t.val<16
+  · have e : (⟨0+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v34_0 u
+  by_cases h1 : t.val<32
+  · have e : (⟨16+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v34_1 u
+  by_cases h2 : t.val<48
+  · have e : (⟨32+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+    exact e ▸ arc_v34_2 u
+  have e : (⟨48+u.val,by omega⟩ : Fin 64) = t := Fin.ext (by dsimp [u]; omega)
+  exact e ▸ arc_v34_3 u
+end HopfSpec.MixedReport.LastRow

@@ -1,0 +1,81 @@
+{
+  "weighted_interval_bound": {
+    "row": 2478,
+    "upper": "0.000049143696297991",
+    "exact": "17742088200848502495924644743228520592887067823641076858178231705598758165677699793029888590344216044886076140061/361024699755314447993862444147575404718410036924916748478230178138580925029454511635660607046767303568628651156045824"
+  },
+  "independent_absolute_bound": {
+    "row": 2498,
+    "upper": "0.000789404744251224",
+    "exact": "427491916168078356596557937585452627214920431209717256490230913713364845276778644345266004157590846386139901028599/541537049632971671990793666221363107077615055387375122717345267207871387544181767453490910570150955352942976734068736"
+  },
+  "last_arcs_chord_lower": [
+    {
+      "arc": 664,
+      "bound_below_micro": 23,
+      "substep": 16,
+      "component": 2
+    },
+    {
+      "arc": 665,
+      "bound_below_micro": 22,
+      "substep": 16,
+      "component": 2
+    },
+    {
+      "arc": 666,
+      "bound_below_micro": 21,
+      "substep": 16,
+      "component": 2
+    },
+    {
+      "arc": 667,
+      "bound_below_micro": 20,
+      "substep": 16,
+      "component": 2
+    },
+    {
+      "arc": 668,
+      "bound_below_micro": 20,
+      "substep": 16,
+      "component": 2
+    },
+    {
+      "arc": 669,
+      "bound_below_micro": 140,
+      "substep": 21,
+      "component": 0
+    },
+    {
+      "arc": 670,
+      "bound_below_micro": 8163,
+      "substep": 21,
+      "component": 0
+    },
+    {
+      "arc": 671,
+      "bound_below_micro": 137428,
+      "substep": 17,
+      "component": 0
+    }
+  ],
+  "arcs_certified_above_001": [
+    671
+  ],
+  "precision_bits": 144,
+  "scope": [
+    416,
+    671
+  ],
+  "steps": 32,
+  "order": 22,
+  "source_sha256": "8ed5e08a03074d4d109efea09a171cb1e9039a39f2f382e6188363b70fe3a6d4",
+  "data_sha256": {
+    "round2f-centers.f64le": "603a6e7bace502c2ca03f4a6b3ff6a9343212f3a53c3f9faa38065a0e38bb47a",
+    "round2f-blocks.f64le": "6349b4ac5a5ee1740e0fd931f447f900956d1c876f5b6e6c70dac4f6f519fdff",
+    "round2d-radii.f64le": "2f52d6b73e3021d7452b3889ca4ab8604f432d9bb21908809046f7303d1bafbf",
+    "round2d-A.f64le": "c48788817adad63fac4e6f1ab71f43b1415eb750318f7ddc792582ffcf6aa0ad"
+  },
+  "volume_lower": "83265651616292284818972536586956407468595139/781250000000000000000000000000000000000000000",
+  "gap_lower": "1128628888246067233426004434534317898364337826871/5000000000000000000000000000000000000000000000000"
+}

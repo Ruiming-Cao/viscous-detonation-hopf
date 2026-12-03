@@ -1,0 +1,22 @@
+2z audit=af45480846bec7788287f383da69763fef2749e3f24e751d1a716f0f4011dcc9
+Round2aaGraph source=51fba7d11294a8641829e13d3d64e960e1a451bc535f5d49c8aeb003ff7b985d olean=5c74bf4da39da8ac053643a3675b8cbde98fc97ab7a730d77cdf6501983f52cd
+Round2aaNodes source=153e6342dac650d423f79ae787752c2dc646995a4370107e8ae745b1057ba801 olean=6b8315f6abb78f911712c586e5a9862c59d0f4e3f12b3149eb0dec816f16cd5d
+Round2aaJumps source=f25d8d885892a84d0666417bf47bcbddfa25a998673c2d4370be8240f701cef5 olean=98ca1dada7c7a2e705ec8c2ccb8b9e25ca4807cfe713e99adc53f7d2166bde4e
+Round2aaAssembly source=60706abb6912249baa004dc01ab2a8f6b3e7b38940ae44e97b08150de439480d olean=5c329b3c229e4728cb2d45bb28a272c68417bc3501699919b90007767e0ecc18
+Round2aaPhysical source=fde080ddfe657fef1cc0e2b462575e915a3370ae3344d360487635da07b294d9 olean=71850dc2cf1b75682a9352de76183059f6593ac69b48e2b0a49a2dd1913b5049
+'HopfSpec.MixedReport.Parametric.graph_rows_joint_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.nodeDirection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.node_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.node_pair_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.recentered_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.recentered_node_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.jump_node_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.graph_jumps_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.graph_recentered_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.nodes_joint_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.closure_joint_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.system_of_graph_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.frozen_of_system_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.base_branch_of_endpoint_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

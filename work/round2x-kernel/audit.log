@@ -1,0 +1,54 @@
+2w audit=66de1f9a8219ed22060f4b573cd780ef3e7c7466377fda00275143087d43c660
+Round2xFast0677 source=9c5c87669ce30acb1dc25c5451c588daed6c02f7b82324fbe727c781cd904ac4 olean=f4efab1d539f05d21bad57cb15fb5b61490de107def224cb6f7c7b8bc56bc007
+r0677.bin sha256=e7b72f8bde9979df1d1b9d034880dfb2ac2aef489fa22398cd66844bd2a1dbd9
+Round2xPhysical source=e86700a12b7719807b569340fc3988fcaaa61991b73e6e6937b4b2c811f57a44 olean=17169d65c99491d382fbfa86ea1a8671d42136903e917bf97168397aa9f58017
+Round2xLite source=0d8ec707d8845bd8b5aaafd99c1747d9da4cfadbb46c9e087c6db4910eb9367f olean=4d7e1e92e0a9da063e806653592bb26bbb69117fad04cb0b693687f58ce75f92
+../round2d-radii.f64le sha256=2f52d6b73e3021d7452b3889ca4ab8604f432d9bb21908809046f7303d1bafbf
+../round2e-trial-blocks.f64le sha256=e8f8dce4c2924a690fa52f522d1d19f41cf9f33092a86515ebcee392a615c1a7
+../round2f-blocks.f64le sha256=6349b4ac5a5ee1740e0fd931f447f900956d1c876f5b6e6c70dac4f6f519fdff
+Round2xLite2704 source=ec98d0473a81d68427e746efa7d28c87677d5a7d8efee66dcfbfd1eee617d5bd olean=414882e1fd7c8e7b6164ea9c20f321065d3569ca45d6aed079f5a0fa3d196650
+r2704.bin sha256=4e565f441f1daedb57f44280d136a6b33148c62c1ab79e952e19017273dd0e6b
+Round2xLiteBridge source=5a12b951fa94c5c2df0fcf49a76025d541dd4fda2a15aafccb389caaa0c05e55 olean=c8017a22f2601176a31f4edaa014be6020903799ebf30c0fb2f3963226325ee9
+Round2xBlock source=277af34d6acb2d6d2d16ace7d9726c400f464f678225c796136b3b8ca23cf12e olean=723a43569bb7b706448a42b684bfade5528c5cb0d9eec935ac5c3e494b67f006
+Round2xLane source=0c0775df4177e936d3089646cde4f16258456f9dc88ad284ef8b1a12ab815d64 olean=ba5fe1168b7e5ad3080d8c4a4f7028f74e77cfc2b29d0780c490f73a9938cc86
+Round2xLaneTable source=79c0f54a2fe8a36a43e30c2bd3e89cbf2a30d96bfedfcdd1423137ac6da94c2b olean=a86e0a06a66c056be1fcd991eef9451676afa699a588a6d8f01097fcd5047cda
+Round2xLaneRow2706 source=ad1524c4b9510bd81d5b828064d7f3958af4140909c6314a16d27fc461e2ec74 olean=793e009e3830131cee5326e81ba0114895606a440d1f000edeea3514b1aa3de8
+Round2xLaneRun2706 source=b65fba87fac916e343ccd5b91e874cfee15bc2ca384dd6a137564b8bce7d1620 olean=fa946cb9767683e7cccf40fde81b8c5d1fceeb08ebea78755b9f7b3e514e0148
+Round2xLaneCompare source=a8c9011863087a9ace6e4bb1b77f23bcceec519bab80b1330e4bd5ac04f38747 olean=85b6d2b274c321ad09af4ddaa1aa4819eb3985c822c13de49fc68db0fb5e2046
+Round2xEnvelope source=2996c7df4d64f0bd68ea1ca773fd70a9e70b206209b3d64ecc4620c2a1729a11 olean=f416ff6d32f3cf039b39a04077e9c3920dee6c46503faa777cccfe416b8331d8
+'HopfSpec.MixedReport.FrozenRows.FastRows.r0677' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.orbit_after_677' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.LiteRows.envelope2704' does not depend on any axioms
+'HopfSpec.LiteRows.factors600' does not depend on any axioms
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.left_eq' depends on axioms: [propext]
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.col_eq' depends on axioms: [propext]
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.ab_eq' depends on axioms: [propext]
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.sum_eq' depends on axioms: [propext]
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.close_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.LiteBridge.block2704' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lane.s2706_0' does not depend on any axioms
+'Lane.s2706_1' does not depend on any axioms
+'Lane.s2706_2' does not depend on any axioms
+'Lane.s2706_3' does not depend on any axioms
+'Lane.s2706_4' does not depend on any axioms
+'Lane.s2706_5' does not depend on any axioms
+'Lane.s2706_6' does not depend on any axioms
+'Lane.s2706_7' does not depend on any axioms
+'Lane.s2706_8' does not depend on any axioms
+'Lane.s2706_9' does not depend on any axioms
+'Lane.s2706_10' does not depend on any axioms
+'Lane.s2706_11' does not depend on any axioms
+'Lane.s2706_12' does not depend on any axioms
+'Lane.s2706_13' does not depend on any axioms
+'Lane.s2706_14' does not depend on any axioms
+'Lane.s2706_15' does not depend on any axioms
+'Lane.s2706_16' does not depend on any axioms
+'Lane.s2706_17' does not depend on any axioms
+'Lane.s2706_18' does not depend on any axioms
+'Lane.s2706_19' does not depend on any axioms
+'Lane.s2706_20' does not depend on any axioms
+'Lane.s2706_21' does not depend on any axioms
+'HopfSpec.MixedReport.FrozenRows.compressed_at_2706' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.Envelope.unsigned_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.Envelope.row_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.Envelope.row_budget_split' depends on axioms: [propext, Classical.choice, Quot.sound]

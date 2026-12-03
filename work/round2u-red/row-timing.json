@@ -1,0 +1,28 @@
+{
+  "claim": "row 2706 of actual frozen coeff",
+  "input_sha": "1511e00a20dcf14f60dad77f21f1fc4cc56c9a09ac70cb1bf0ad3e43794f0b26",
+  "formal_tail_sha": "3ad7e6e1fb2760e16b3011c445e2644ad09e5ead54679e1148e6d08137f86917",
+  "submodules": 11,
+  "partial_sums": 170,
+  "terms_per_leaf": 16,
+  "last": 4,
+  "slices_seconds": [
+    32.98,
+    47.75,
+    48.36,
+    45.5,
+    58.19,
+    55.19,
+    55.33,
+    56.41,
+    57.88,
+    68.62,
+    53.62
+  ],
+  "row_kernel_seconds": 20.11,
+  "combine_seconds": 26.19,
+  "terminal_seconds": 19.2,
+  "sum_timed_seconds": 645.3300000000002,
+  "terminal": "key=bf4c8801088918a8336afd43bb0865328dbba4bd76b72bf28c1f9620d64a5ca7 olean=453be741901f240d82d473a6800b3f1f7175e5f2784a984c4d92583791c0f4fe exit=0",
+  "axioms": "'HopfSpec.MixedReport.FrozenRows.RowKernel.sum2706_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HopfSpec.MixedReport.FrozenRows.RowKernel.sum2706_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

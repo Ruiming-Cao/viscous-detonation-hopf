@@ -1,0 +1,2 @@
+key=1e8282ff59f40c149c34f8b44212953238c32f049583e9cd32341ec817ac0b97 olean=e60fde0d15f70a7f9ff5d454d0cd76d234bae4ae5993e8e543115fd6450c1fd5 exit=0
+'HopfSpec.MixedReport.FrozenRows.RowBatch.r0019' depends on axioms: [propext, Classical.choice, Quot.sound]

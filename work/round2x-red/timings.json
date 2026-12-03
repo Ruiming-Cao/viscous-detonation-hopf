@@ -1,0 +1,20 @@
+{
+  "q": 2706,
+  "shared_table_build_s": 17.81,
+  "row_data_build_s": 10.78,
+  "kernel_segments_s": 18.27,
+  "comparison_mathlib_s": 26.03,
+  "row20_unsplit_s": 206.78,
+  "checks": {
+    "Round2xLaneRow2706": "key=9aa1bfd842e2e1841ea115b30d8d10b6e93e094a9925fa918a1e55758b1e5082 olean=793e009e3830131cee5326e81ba0114895606a440d1f000edeea3514b1aa3de8 exit=0",
+    "Round2xLaneRun2706": "key=b87f7307021b8821db1e4834dc63888e3f6b0b5c10f341d076981f40cde02717 olean=fa946cb9767683e7cccf40fde81b8c5d1fceeb08ebea78755b9f7b3e514e0148 exit=0",
+    "Round2xLaneCompare": "key=b658636998bf019ea412ca3de8d57ed167d4ab22fb0e9078759fd14a8717954b olean=85b6d2b274c321ad09af4ddaa1aa4819eb3985c822c13de49fc68db0fb5e2046 exit=0"
+  },
+  "frozen_denominator_exponents": {
+    "A": 535,
+    "J": 149,
+    "weights": 169
+  },
+  "finite_weighted_sum_agrees": true,
+  "all_rows_data_semantics_proven": false
+}

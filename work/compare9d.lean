@@ -1,0 +1,14 @@
+import HopfSpec.FirstBlockField
+#check HopfSpec.baseField
+#check HopfSpec.baseMatrix
+#check HopfSpec.flowRadius
+#check HopfSpec.base_rate_upper
+#check HopfSpec.baseMatrix_bound
+#check HopfSpec.base_remainder_lip
+#check HopfSpec.baseField_zero
+#check HopfSpec.baseField_lip
+#check HopfSpec.baseField_smooth
+#check HopfSpec.exp17_bound
+#check HopfSpec.baseField_derivatives
+#check HopfSpec.firstBlock_remainder
+#check HopfSpec.firstBlock_species

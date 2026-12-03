@@ -1,0 +1,45 @@
+2ab audit=412e84dcddb31541b2b3b42c159182f591b3a6ae076c2445cf97d8ee661ae906
+Round2acTrajectory source=cc3712ee5573aef713cb53d50538d8630b109635f23066ae6e06e3cdc94ca168 olean=4c97fe136a230ee5028f95e56dcf84006be6bf1a381a50fd74a96dd3abe5bbe9
+Round2acBase source=c358de4d89a30d77f6f37504265aa74c6c5b51f6d6d13d1f48f1a1e46ad423f7 olean=f534b35420c6b0f06f84409173c3391cb7ffb0d5e735c50cd60c0822cfb9011a
+Round2acAugment source=dd9ab3efee80a38d5e8b56755ea2c95b5be35548bc06c3b09763dba064f1315b olean=b56e6491164f380817f6592fbbfc6df82241ce52d6728c1a91bfe80bc456d74f
+Round2acTube source=11108a7e6d7a0cd4a51167177afcf35ffdb2cd396ef03d0dd45508b49cc99275 olean=c687675c66a0ec1bc9e0a5efba96f148ee041c0e37a9a39de0131da355ae0c8e
+Round2acFlow source=56c0d66612c223538775f9cd57d251a303ed706af468581e3bdb99aab7527785 olean=39a19114d96684cb757237c92afb8a56d78587fb78986e0999abfed788f60ee3
+Round2acLinear source=03a2f9d6cea9285229053d4c73f0ad2cb7b54394e628ad9173ff19f532f45b38 olean=4b61d5a2a6aa8431f59bcb9bee7b765615f5ce190f2e02d48f8cea1e6969a16c
+Round2acStrictProxy source=f13f7853bbfd9d5b8ee31aff4c1fce98f01c1a647e3ed276cb14a1d05430c491 olean=525795a16dcb9181cacc47973b55091406b12abf7527e688a395494006fade23
+Round2acQuarter source=8637638d13920fc381020945246f43fa0ee25c27daa0a16bb5646fabdde3e796 olean=c2b1d16e1f0152b407bc434a9f461dd3f531487d6f5bd2ec8ebd5310866bcdae
+Round2acSlice source=81f36002d2fd819d34dda509efd0bfd7d85965f13e285f8b5eb5910046315f79 olean=234ea3b46879b22f66f44aaf014e572d70e312d6a6b12f719c3c2f89b1d910a3
+Round2acPhysical source=72e08e50199d081cc508d0b7d7c833b0c8cc6a8f8ca0fdd09e9762dec65c8a14 olean=25e31a749963809809ef7b1dd53eedbb3e39062214a0c820d2b592e90de45831
+Round2acPhysicalJet source=e906c69f3b86285cb8268a2bde245803aee496975a945259c3b84daeee0d827b olean=0b79e0dca8f4b1df98c11e176a4e963f0917f1df92b171660b31f85eae29adb2
+Round2acQuarterVariation source=5c1eee51643ae266edaf246361a91e845120706abbcc13d73aba5546cfc85133 olean=6e86b5c7c2ffbcd64f2d2285282ab4a4a7180e1c677cb47c01eb862d3bffd8a4
+'HopfSpec.ParamQuarter.field_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.physical_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.trajectory_of_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.trajectory_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.base_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.param_base_at_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.domain_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.augmented_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.augmented_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.project_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.compact_derivative_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamTube.smooth_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamTube.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamTube.bounded_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamTube.local_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamFlow.mixed_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamFlow.strict_time_of_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamFlow.augmented_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamFlow.proxy_time_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.quarter_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.pinEndpoints_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.pinEndpoints_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.pinEndpoints_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.pin_conditions_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.Parametric.unpin_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.mesh_quarter_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.FrozenRows.base_branch_with_actual_quarters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HopfSpec.ParamQuarter.true_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ParamQuarter.quarter_variation' depends on axioms: [propext, Classical.choice, Quot.sound]

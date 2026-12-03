@@ -1,0 +1,38 @@
+{
+  "arc": 671,
+  "steps": 32,
+  "components": 20,
+  "strict_components": 640,
+  "strict_inequalities": 1280,
+  "minimum": {
+    "value": "765512380355103718584822127961189487406575/730750818665451459101842416358141509827966271488",
+    "approx": 1.0475696513801192e-06,
+    "step": 0,
+    "component": 14,
+    "side": "lower"
+  },
+  "maximum": {
+    "value": "443164996280512391205731167483777492448497/2787593149816327892691964784081045188247552",
+    "approx": 0.1589776457549812,
+    "step": 20,
+    "component": 4,
+    "side": "lower"
+  },
+  "relative_minimum": {
+    "value": "1835766161769934224486568301086601664345/14136747345317648215169313536924009109961136",
+    "approx": 0.00012985774711309203,
+    "step": 22,
+    "component": 5,
+    "side": "lower"
+  },
+  "relative_maximum": {
+    "value": "332748605470854576594510743428515469798/1503979433736045563385997507936445076779",
+    "approx": 0.22124544924412398,
+    "step": 6,
+    "component": 14,
+    "side": "lower"
+  },
+  "variation_sha256": "e3517fd5c275c326be2a7023ab5174c942f6528f95478f482ce758db1cf1aa35",
+  "entrance_coeff_sha256": "475aa46ce0b1661a0c9f6de63bfe21d469f4ba5ce1ff1dad27ddbca93ff1b9d3",
+  "tube_first_sha256": "97c20405c92979f750292bd4ec84272f510ac47ff53042b03463ca8b5d94b5a1"
+}

@@ -1,0 +1,28 @@
+{
+  "center": {
+    "dim": 4,
+    "order": 22,
+    "h": "1/128",
+    "steps": 32,
+    "component_updates": 128,
+    "grid": 512,
+    "bits": 576,
+    "packed": "2611669255225e3baead68d5b8279a443d9f194b9c2fd7c4956e56d90e35c43e",
+    "coefficients_sha256": "d90e5dfe4564e38c1fbc1395b3e4e19a853145934c253c132b0a17d695acbdd8",
+    "source_archive": "ada503c67ec7604841ff9eaef748d3761726272a64b66b30fd1af7d617fa7abc",
+    "raw_last_arc": "060314438e122c2833b50c36b05a8119417b4614a2e7020684a2a8c6fb44e125"
+  },
+  "variation": {
+    "dim": 20,
+    "order": 18,
+    "h": "1/128",
+    "steps": 32,
+    "component_updates": 640,
+    "grid": 512,
+    "bits": 576,
+    "packed": "e3517fd5c275c326be2a7023ab5174c942f6528f95478f482ce758db1cf1aa35",
+    "coefficients_sha256": "475aa46ce0b1661a0c9f6de63bfe21d469f4ba5ce1ff1dad27ddbca93ff1b9d3",
+    "source_archive": "0ab12419c273c2f12313f7c8f1393de99508d85c106d2b3186c741715a758a7c",
+    "raw_last_arc": "5b64d4d3480b4f8216d6d38bbadc393976ddebf64eaa7e3527ace0c2548b3772"
+  }
+}

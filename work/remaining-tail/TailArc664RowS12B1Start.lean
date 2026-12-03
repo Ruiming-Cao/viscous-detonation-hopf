@@ -1,0 +1,26 @@
+import TailArc664Data
+namespace HopfSpec.TailArc664
+open Round2hTaylor Round2jEngine
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+
+theorem vs12_1 : ∀ m : Fin 9, vsq 12 1 0 m=sq (fv 12 1 0) m := by decide +kernel
+theorem vi12_1 : initialCheck physical (table 12 1) 16 64=true := by decide +kernel
+theorem di12_1 : ∀ j,dirInitialCheck (table 12 1) (dir 12 1 j)=true := by decide +kernel
+private theorem e12_1_0 : ∀ m : Fin 9,vsq 12 1 1 m=dsq (fv 12 1 0) (fv 12 1 1) m := by decide +kernel
+private theorem e12_1_1 : ∀ m : Fin 9,vsq 12 1 2 m=dsq (fv 12 1 0) (fv 12 1 2) m := by decide +kernel
+private theorem e12_1_2 : ∀ m : Fin 9,vsq 12 1 3 m=dsq (fv 12 1 0) (fv 12 1 3) m := by decide +kernel
+private theorem e12_1_3 : ∀ m : Fin 9,vsq 12 1 4 m=dsq (fv 12 1 0) (fv 12 1 4) m := by decide +kernel
+theorem ds12_1 (j : Fin 4) : ∀ m : Fin 9, vsq 12 1 (j.val+1) m=dsq (fv 12 1 0) (fv 12 1 (j.val+1)) m := by
+  fin_cases j
+  · exact e12_1_0
+  · exact e12_1_1
+  · exact e12_1_2
+  · exact e12_1_3
+theorem v12_1_0 : vc 12 1 0=true ∧ ∀ j,tangent 12 1 j 0=true := by decide +kernel
+theorem v12_1_1 : vc 12 1 1=true ∧ ∀ j,tangent 12 1 j 1=true := by decide +kernel
+theorem v12_1_2 : vc 12 1 2=true ∧ ∀ j,tangent 12 1 j 2=true := by decide +kernel
+theorem v12_1_3 : vc 12 1 3=true ∧ ∀ j,tangent 12 1 j 3=true := by decide +kernel
+theorem v12_1_4 : vc 12 1 4=true ∧ ∀ j,tangent 12 1 j 4=true := by decide +kernel
+theorem v12_1_5 : vc 12 1 5=true ∧ ∀ j,tangent 12 1 j 5=true := by decide +kernel
+end HopfSpec.TailArc664

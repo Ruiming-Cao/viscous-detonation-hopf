@@ -1,0 +1,6 @@
+.lake/
+.proof-build/
+*.olean
+*.ilean
+__pycache__/
+*.lock

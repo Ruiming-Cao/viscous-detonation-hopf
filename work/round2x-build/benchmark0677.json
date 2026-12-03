@@ -1,0 +1,13 @@
+{
+  "row": 677,
+  "pid": 105332,
+  "sample_utc": "2026-12-02T15:18:14.2506335Z",
+  "wall_seconds": 340.814,
+  "cpu_seconds": 313.703125,
+  "peak_ws_bytes": 4119420928,
+  "peak_private_commit_bytes": 4102078464,
+  "kernel_elapsed_seconds": 380.0,
+  "verified_module": "Round2xFast0677",
+  "resource_sample": "Counters sampled at wall_seconds. Reported peaks are lower bounds for the completed run.",
+  "audit_header": "key=85a34e2099841a5519bc212ef402473d2d7fbf02da69d7969a352dba1e1bcf8e olean=f4efab1d539f05d21bad57cb15fb5b61490de107def224cb6f7c7b8bc56bc007 exit=0"
+}

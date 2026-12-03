@@ -1,0 +1,10 @@
+import Mathlib.Analysis.ODE.PicardLindelof
+import Mathlib.Analysis.ODE.Gronwall
+import Mathlib.Analysis.Calculus.Implicit
+
+#check IsPicardLindelof.exists_forall_hasDerivWithinAt_Icc_eq
+#check dist_le_of_approx_trajectories_ODE
+#check ImplicitFunctionData.implicitFunction_hasStrictFDerivAt
+#print axioms IsPicardLindelof.exists_forall_hasDerivWithinAt_Icc_eq
+#print axioms dist_le_of_approx_trajectories_ODE
+#print axioms ImplicitFunctionData.implicitFunction_hasStrictFDerivAt

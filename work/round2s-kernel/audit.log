@@ -1,0 +1,52 @@
+audit.log sha256=0429f2a52dc38c72588a46e899e92de2b955011b698776251775fd4526d1d44a
+round2f-centers.f64le sha256=603a6e7bace502c2ca03f4a6b3ff6a9343212f3a53c3f9faa38065a0e38bb47a
+Round2sPolyCore source=90b2dee25479c83ff29aa6cf75c7de6b62845be9769f9daccc5240d66f94a651 olean=3b8aab62e676b9a25a009c25e744e3ab9b4236209a048294aa782e405130b8a1
+Round2sPoly1 source=8966d5328abcabc6fa0eee8a5e16a5e44055ea7878a35a41143bd46102cd976a olean=a31aac6c199bbfde3b99049c44b4fb1015d32c2d2cfb078b74390eb7bc92dcb0
+Round2sPoly2 source=5f75ab4de24bdc49103507b24929864007992ef8e4eda3d3b326446aa77a0659 olean=e1751462c31219eb95502b2b13108cfb232dd9f0ce843a7638bdc8ee743be4f6
+Round2sPoly3 source=dac2f6e89c56b1bf2f536b97865374ea4c4d6e23f20fa37ec0260ec981e2dead olean=e363fea7022d2954a2a07e1509362bf0c776674db9e9c850c310f20a416b264e
+Round2sNodes source=e2ec6ad50497d33b1c91ef37c19a3caf1ef314147a1f183e10638f9b65bfb6ce olean=82c8d0e39d74deb7faa0263462fe63cfc8aca2b1c9e6cf371333ac487ede1b9e
+Round2sPolyNodes source=0742d7998f340042142304b4972eae515e50b0cbd579c61077be89a8c9e98036 olean=d17584c912c1e41da536c4ac97990686ba13300d73edd0414c9df82464849123
+Round2sCold source=821c9c4c7d768acbd361b2eff3d85690def82c1f9f19658ab56100233f6acf2b olean=32123d4aec4cc7662ebc6baf14bccbdc4bf16f796c52d33f1829e06f66d1e438
+Round2sRate source=ef5f927b1aacd3a9c0b5c2251f7dc26ced80154e5f46644e0e009d8c463bc608 olean=3840fbac4c5580b2303c55b9fcf4e5c7e6df9b56329b34460630c94621d20a55
+Round2sRateEffect source=5a8d1bf0eec467f2282b2cd7e27cdfa68db90f550548f1f36b9dafb5beda2e00 olean=5d9a64b0f5d5224dec16832e57bb5fa4ae05d958fdd2f7248e02a5ac623c63bc
+Round2sColdComparison source=caf7842060068efc17fe5557b336198e757e0d1d81f20be4e39d4eded02e8196 olean=cc5d727bff07650220ac5ce2a4fef802f17569b110ef69e918e9e96cbb491664
+Round2sPolySound source=fb2e925fbd776b16606c0ec94e514f7432ab5c59fc25f9121a3366d96462cae2 olean=caaa8581214e8952996aadbbcf345ae6a4e58b4eff85108ddc315762434874f3
+Round2sPhysical source=a6b9c2044f37a84e1fd3368d82e3c0581d0cd1ee846e7fd10ef728fd9e1c3312 olean=cca31e84245cd8a6f47bf60e50e2e86a5e257a117d9c9fa659f48dc481cbf84e
+Round2sHotLip source=dfbaf2470c9273d7c0b445a06783f238760de3936fd3a8d7ddcb9848161853f6 olean=4e379a786084404cca7e81ef5008724b1b306d782ae263d0d3f160ce5cb9bfa1
+Round2sPhysicalRate source=58af9e1036f11bc1de3a2545b0958bbd5dbe8d5b291abae7b460d672f903e8f4 olean=4183e6d5fd9bc9c8b49be4cdbb6de478db019b6acbd27a5c8bfcc6caa59a9a09
+Round2sHotRate source=831ff97199c8b9d3b679e32aec6850d7c82658976c3ff7034189ded42349b40c olean=c4a3ed84616fbe00063a519f3de2c52eda8fe8818d63fd7bcd3abada839dd694
+Round2sIgnitionFit source=3359a4d4b770ee80357e39510dea2f22e753ab27ff3d2b8aa5efaefd16e8b206 olean=c6c6cc38a1c2fea5c9b18c51dd1e7ccc88418db17a5469b621a27a1f06ceb5c2
+Round2sFirst source=1f816a8c325536c442940f862610e615bd078ce77c0fa9da8abbd21bee998aeb olean=12d071a990f3a214e151797bd4db06442ede2f9988c7a384f4e5afda2e44181d
+'HopfSpec.ColdPoly.val_diff_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.val_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.checked1' depends on axioms: [propext]
+'HopfSpec.ColdPoly.checked2' depends on axioms: [propext]
+'HopfSpec.ColdPoly.checked3' depends on axioms: [propext]
+'HopfSpec.Round2sNodes.entry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.Round2sNodes.exit_sound_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.tail_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.tail_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.Cold.last_two_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.Cold.locally_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.Cold.sum_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.calibrated_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.rate_field_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.cold_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.cold_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.point_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.point_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.point_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.ColdPoly.point_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.last_three_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.orbit_from_first_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.actual_physical_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.physical_lip64' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.hot_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.sharp_ignition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.physical_rate_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.physical_rate_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.RateAudit.gronwall_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.VolumeFlow.hot_fitted_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.IgnitionFit.decreasing_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.IgnitionFit.along_temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HopfSpec.MixedReport.first_jump_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

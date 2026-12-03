@@ -1,0 +1,97 @@
+{
+  "inputs": {
+    "A": "c48788817adad63fac4e6f1ab71f43b1415eb750318f7ddc792582ffcf6aa0ad",
+    "radii": "2f52d6b73e3021d7452b3889ca4ab8604f432d9bb21908809046f7303d1bafbf",
+    "centers": "603a6e7bace502c2ca03f4a6b3ff6a9343212f3a53c3f9faa38065a0e38bb47a",
+    "blocks": "6349b4ac5a5ee1740e0fd931f447f900956d1c876f5b6e6c70dac4f6f519fdff"
+  },
+  "interval": [
+    -64,
+    0
+  ],
+  "absolute_arcs": [
+    416,
+    671
+  ],
+  "parameter_decimals": [
+    "0.2560213094850550034988142971186038335829746267361031",
+    "0.9683221204539823687079956712451356193866279588248932",
+    "9.052960508841271020252938294402731639732096684064748"
+  ],
+  "precision": "binary128, independent 256 local IVPs",
+  "caveat": "Numerical convergence at the center; no interval or whole-box derivative certificate.",
+  "integrations": {
+    "4x20": {
+      "weighted_signed_center": {
+        "row": 2506,
+        "maximum": 1.3939422781954975
+      },
+      "weighted_absolute_center": {
+        "row": 2506,
+        "maximum": 1.3951571228400432
+      },
+      "weighted_center_derivative_defect": {
+        "row": 2690,
+        "maximum": 2.0656922483206488e-08
+      }
+    },
+    "8x26": {
+      "weighted_signed_center": {
+        "row": 2478,
+        "maximum": 3.066660937892605e-05
+      },
+      "weighted_absolute_center": {
+        "row": 2498,
+        "maximum": 0.0007656402601224821
+      },
+      "weighted_center_derivative_defect": {
+        "row": 2506,
+        "maximum": 1.9290853363255384e-12
+      }
+    },
+    "12x30": {
+      "weighted_signed_center": {
+        "row": 2478,
+        "maximum": 3.066703510807646e-05
+      },
+      "weighted_absolute_center": {
+        "row": 2498,
+        "maximum": 0.0007656401093728989
+      },
+      "weighted_center_derivative_defect": {
+        "row": 2506,
+        "maximum": 1.929117034028474e-12
+      }
+    }
+  },
+  "differences": {
+    "4x20_minus_finest": {
+      "weighted_signed_center": {
+        "row": 2506,
+        "maximum": 1.393921203495661
+      },
+      "weighted_absolute_center": {
+        "row": 2506,
+        "maximum": 1.3944055090327745
+      },
+      "weighted_center_derivative_defect": {
+        "row": 2690,
+        "maximum": 2.065647331905289e-08
+      }
+    },
+    "8x26_minus_finest": {
+      "weighted_signed_center": {
+        "row": 2506,
+        "maximum": 4.6101988929796623e-10
+      },
+      "weighted_absolute_center": {
+        "row": 2506,
+        "maximum": 4.6102319493742124e-10
+      },
+      "weighted_center_derivative_defect": {
+        "row": 2506,
+        "maximum": 5.3282028134357627e-17
+      }
+    }
+  }
+}

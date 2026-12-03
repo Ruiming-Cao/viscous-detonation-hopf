@@ -1,0 +1,24 @@
+{
+  "dimension": 4,
+  "arcs": 256,
+  "steps_per_arc": 32,
+  "records": 8192,
+  "precision": 144,
+  "order": 22,
+  "bytes": 6029344,
+  "compressed_bytes": 3705073,
+  "uncompressed_sha256": "0317d8448b1e54f84471fc5669488478f11b07117dba33dee37241bfc0b57317",
+  "gzip_sha256": "ada503c67ec7604841ff9eaef748d3761726272a64b66b30fd1af7d617fa7abc",
+  "endpoint_sha256": "feb41d097b0d6e3a8c42a1ea1c52f354b3ce7b99dc3c092680e2086f94b19bd2",
+  "source_sha256": "8ed5e08a03074d4d109efea09a171cb1e9039a39f2f382e6188363b70fe3a6d4",
+  "instrumented_sha256": "20780977dd92b80093d2682c9efadd93572650c4f686688d923d9670edbb88d5",
+  "header_sha256": "64c6f34893604f97a788472cab8546ca2698c20934f3f2cd9b218d46f7e73700",
+  "reader_sha256": "dee732bb6f8fc8646f6942d4af36f6585b9f046706c297351e68bcead57684b2",
+  "input_sha256": [
+    "603a6e7bace502c2ca03f4a6b3ff6a9343212f3a53c3f9faa38065a0e38bb47a",
+    "6349b4ac5a5ee1740e0fd931f447f900956d1c876f5b6e6c70dac4f6f519fdff",
+    "2f52d6b73e3021d7452b3889ca4ab8604f432d9bb21908809046f7303d1bafbf"
+  ],
+  "domain_sha256": "c7631875ef8d661455d1115bab4c527de6babd6e6b0c086606d230c4976fbe3d",
+  "reports_reproduced_including_original_line_endings": true
+}
