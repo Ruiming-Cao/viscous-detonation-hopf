@@ -28,4 +28,10 @@ lake env python ../../tools/rebuild.py
 
 The last command builds the finite-segment proof and checks 30 public axiom reports. The recorded audit used verified upstream artifacts. Its reported axioms were `propext`, `Classical.choice` and `Quot.sound`. A clean rebuild of the entire dependency graph was not verified for this release. [Audit declarations](work/round2ac-kernel/Audit.lean)
 
-GitHub limits large directory listings. Use `git ls-files '*.lean'` in a clone to list every tracked Lean file.
+## Source layout
+
+- [Profile proofs](outputs/proofs) are grouped by proof stage. The physical statements and data readers remain at their original locations under [outputs](outputs).
+- [Tail certificates](work/remaining-tail/arcs) are grouped by ranges of ten arc indices.
+- [Matrix certificates](work/round2u-rows/rows) are grouped by ranges of fifty row indices. Modules that load external packed inputs remain beside their original data paths.
+
+Use `git ls-files '*.lean'` to list all Lean sources in a clone. The reproducible snapshot above contains the same Lean modules in their original layout.
