@@ -1,0 +1,15 @@
+import Round2uBatch1119P0
+import Round2uBatch1119P1
+import Round2uBatch1119P2
+import Round2uBatch1119P3
+namespace HopfSpec.MixedReport.FrozenRows.RowBatch
+open LeftArc.WeightedBatch FrozenMatching
+set_option maxHeartbeats 0
+set_option maxRecDepth 5000
+private theorem r1119S0N1536 : Budget r1119Packed 1119 r1119Den 0 1536 556 := @join r1119Packed 1119 r1119Den 0 768 768 48 508 r1119Part0 r1119Part1
+private theorem r1119S1536N1172 : Budget r1119Packed 1119 r1119Den 1536 1172 841 := @join r1119Packed 1119 r1119Den 1536 768 404 816 25 r1119Part2 r1119Part3
+private theorem r1119S0N2708 : Budget r1119Packed 1119 r1119Den 0 2708 1397 := @join r1119Packed 1119 r1119Den 0 1536 1172 556 841 r1119S0N1536 r1119S1536N1172
+theorem r1119 : (∑ j : Row, |coeff 1119 j|) ≤ 8/10^11 :=
+  close_row 1119 (p:=r1119Packed) (d:=r1119Den) (b:=1397) r1119Bits r1119Scale (by decide) r1119S0N2708
+#print axioms r1119
+end HopfSpec.MixedReport.FrozenRows.RowBatch
