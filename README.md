@@ -4,16 +4,16 @@ This repository contains Lean proofs about steady profiles and longitudinal puls
 
 ## What has been proved
 
+- At $a=2.5$, an exact whole-line steady profile passes through all 677 physical nodes of the same certified matching root. The nodal matching derivative is invertible, and the actual local matching branch through the root is locally unique. [Certified base profile and branch](outputs/CertifiedBaseProfile.lean)
+- There exists $\delta>0$ such that this matching branch yields whole-line physical profiles for every $a\in[2.5,2.5+\delta]$. They connect the prescribed end states, pass through the corresponding nodes, and preserve the phase marker at zero and the physical bounds. The proof preserves the certified profile at the base parameter. The current result provides no numerical lower bound for $\delta$. [Local physical family](work/restart3-core/Restart3LocalPhysical.lean)
 - At each admissible base inlet, the actual burnt-end trace is jointly strictly differentiable in the model parameter and inlet labels on both sides of (a=2.5). The graph agrees with the certified graph on the entire base slice. The result supplies the tail derivative for the local matching branch with the actual flow on all 676 finite segments. [Trace and branch theorems](outputs/Round2adPhysical.lean)
 - On all 676 finite profile segments, the physical flow is jointly strictly differentiable in the model parameter and inlet state, including across ignition. The directional derivative solves the variational equation. [Finite-segment theorem](outputs/Round2acPhysical.lean) · [Variational equation](work/round2ac-theory/Round2acQuarterVariation.lean)
 - At the burnt end, the signed modal coordinates vary smoothly with the parameter and state. A far-field orbit exists at admissible labels, and its trace is unique. [Modal coordinates](outputs/Round2abPhysical.lean) · [Tail selection](work/round2ab-cert/Round2abTailFamily.lean)
-- A whole-line orbit connecting the prescribed end states gives a steady PDE profile with positive specific volume, internal energy at least 1/20, and species bounds and monotonicity. The base matching theorem constructs such a profile conditional on bounds for a frozen matrix with 2,708 rows. [Physical profile and matching theorem](outputs/Round2yPhysical.lean) · [Matrix assembly](work/round2u-cert/Round2uAssembly.lean)
-
 - All 2,708 frozen matrix rows and all 85 coverage groups have been checked in Lean. The assembled theorem proves that every absolute row sum is at most $8\times10^{-11}$. The bundled orbit corollary retains its explicit variation hypothesis. [Full row bound](work/round2u-rows/Round2uAllRows.lean)
 
 ## Remaining proof
 
-Use the verified frozen matrix row bounds to instantiate the base matching theorem and its locally unique branch. Continue the same physical family over [2.5, 3], establish its first longitudinal spectral crossing, and prove nonlinear saturation, the front-speed amplitude law and orbital stability of the periodic branch.
+Certify overlapping parameter intervals that continue the base branch over [2.5, 3], including invertibility along the branch and identification of the same root on each overlap. The overlap theorem supplies agreement given a common root, continuity and local uniqueness. Establish the regularity of the full family and its rightmost simple front marker, then prove the first longitudinal spectral crossing, nonlinear saturation, the front-speed amplitude law and orbital stability of the periodic branch. [Overlap theorem](work/restart3-red/Restart3Overlap.lean)
 
 ## Reproducing the checks
 
@@ -33,6 +33,8 @@ The recorded Lean 4.19.0 audit used verified upstream artifacts and checked 51 p
 The half-line construction follows the Lyapunov–Perron method described in [Eldering's invariant manifold notes, Section 3.2](https://www.jaapeldering.nl/files/lect-ICMC-invarmflds.pdf). The finite-dimensional matching theorem uses the derivative of the actual trace in the moving modal coordinates.
 
 The historical snapshot contains the packed row inputs for its original matrix subset. Replaying the full matrix additionally requires the packed inputs for all later rows. The source-only publication includes the row proofs and the assembly theorem. The local Lean check of the full row bound and orbit corollary reported only the three axioms above.
+
+The local Lean 4.19.0 checks of the base profile and local physical family exited successfully and reported only `propext`, `Classical.choice` and `Quot.sound`. With the complete external inputs installed, `CertifiedBaseProfile` and `Restart3LocalPhysical` are the build targets for these results.
 
 ## Source layout
 
